@@ -7,18 +7,6 @@
 - **[Stack Overflow](https://stackoverflow.com/):** Un foro de preguntas y respuestas muy útil para resolver dudas específicas de programación, incluyendo problemas en Python.
 - **[Reddit - Learn Python](https://www.reddit.com/r/learnpython/):** Una comunidad de Reddit dedicada a los principiantes y a los interesados en mejorar sus habilidades en Python.
 
-## Tutoriales y Plataformas de Aprendizaje
-
-- **[W3Schools - Python](https://www.w3schools.com/python/):** Tutoriales interactivos que cubren desde fundamentos de Python hasta temas avanzados.
--- **[](https://www.geeksforgeeks.org/taking-input-in-python/?ref=outind) Artículos y tutoriales en profundidad sobre Python y sus aplicaciones prácticas.
-- **[Real Python](https://realpython.com/):** Artículos y tutoriales en profundidad sobre Python y sus aplicaciones prácticas.
-- **[freeCodeCamp - Python](https://www.freecodecamp.org/learn/scientific-computing-with-python/):** Curso gratuito que cubre los fundamentos de Python y se adentra en aplicaciones prácticas.
-
-## Blogs y Artículos Técnicos
-
-- **[Towards Data Science](https://towardsdatascience.com/):** Blog con artículos sobre Python, ciencia de datos, y aprendizaje automático.
-- **[Python Weekly](https://www.pythonweekly.com/):** Boletín semanal con novedades y artículos relacionados con Python.
-
 ## Entornos de Práctica y Katas
 
 - **[Codewars](https://www.codewars.com/):** Plataforma de katas de programación para practicar y mejorar tus habilidades.
