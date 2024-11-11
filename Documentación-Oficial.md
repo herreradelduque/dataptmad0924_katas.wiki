@@ -18,11 +18,6 @@
 - **[The Python Standard Library](https://docs.python.org/3/library/index.html):** Referencia completa de la biblioteca estándar, que incluye módulos, paquetes y ejemplos.
 - **[Awesome Python](https://github.com/vinta/awesome-python):** Colección en GitHub de recursos, proyectos y paquetes útiles para la programación en Python.
 
-## Videos y Canales de YouTube
-
-- **[Python Programmer](https://www.youtube.com/user/ProgrammingKnowledge):** Canal con tutoriales y explicaciones sobre diversos temas de Python.
-- **[Corey Schafer](https://www.youtube.com/user/schafer5):** Videos detallados sobre programación en Python, desde fundamentos hasta temas avanzados.
-
 ---
 
 ¡Esperamos que estos recursos sean útiles en tu aprendizaje y práctica de Python!
