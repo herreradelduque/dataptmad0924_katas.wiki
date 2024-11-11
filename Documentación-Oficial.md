@@ -7,10 +7,4 @@
 - **[Stack Overflow](https://stackoverflow.com/):** Un foro de preguntas y respuestas muy útil para resolver dudas específicas de programación, incluyendo problemas en Python.
 - **[Reddit - Learn Python](https://www.reddit.com/r/learnpython/):** Una comunidad de Reddit dedicada a los principiantes y a los interesados en mejorar sus habilidades en Python.
 
-## Entornos de Práctica y Katas
-
-- **[Codewars](https://www.codewars.com/):** Plataforma de katas de programación para practicar y mejorar tus habilidades.
-- **[HackerRank](https://www.hackerrank.com/domains/tutorials/10-days-of-python):** Reto de "10 días de Python" y muchos otros desafíos en varios niveles.
-- **[LeetCode](https://leetcode.com/):** Ejercicios de programación y desafíos en Python, excelente para entrevistas técnicas.
-
 ---
