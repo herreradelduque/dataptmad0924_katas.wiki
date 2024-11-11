@@ -1,5 +1,3 @@
-## Sitios de Preguntas y Respuestas
----
 ## Documentación Oficial
 
 - **[Documentación de Python](https://docs.python.org/3/):** La referencia oficial para la sintaxis, módulos, y buenas prácticas de Python.
