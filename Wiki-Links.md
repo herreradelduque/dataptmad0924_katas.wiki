@@ -1,11 +1,5 @@
-# Recursos Útiles
-
-Bienvenido a la página de recursos del repositorio `dataptmad0924_katas`. Aquí encontrarás enlaces a sitios web, plataformas de aprendizaje, y documentación que te ayudarán a mejorar tus habilidades en Python y resolver katas.
-
----
-
 ## Sitios de Preguntas y Respuestas
-
+---
 ## Documentación Oficial
 
 - **[Documentación de Python](https://docs.python.org/3/):** La referencia oficial para la sintaxis, módulos, y buenas prácticas de Python.
